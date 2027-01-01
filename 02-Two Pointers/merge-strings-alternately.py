@@ -1,0 +1,14 @@
+# Merge Strings Alternately (Easy)
+# https://neetcode.io/problems/merge-strings-alternately/question
+
+class Solution:
+    def mergeAlternately(self, word1: str, word2: str) -> str:
+        s = ""
+        i = 0
+        while i < len(word1) and i < len(word2):
+            s += word1[i] + word2[i]
+            i += 1
+
+        s += word1[i:] 
+        s += word2[i:]
+        return s
